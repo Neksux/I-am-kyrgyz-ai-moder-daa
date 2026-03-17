@@ -1,0 +1,1 @@
+# I-am-kyrgyz-ai-moder-daa
